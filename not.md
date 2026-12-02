@@ -1,1 +1,2 @@
 - `git status` : affiche l'état des fichiers
+- `git add` : place les modifications dans l'index
