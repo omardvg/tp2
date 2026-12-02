@@ -1,0 +1,1 @@
+- `git status` : affiche l'état des fichiers
